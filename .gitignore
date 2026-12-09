@@ -1,3 +1,7 @@
 .DS_Store
 .venv/
 assets/poster_pdf/*.pptx
+
+# Papers that are NOT open access: keep locally, never publish.
+# Their copyright sits with the publisher, so hosting them would infringe.
+assets/pdf/_private/
